@@ -29,3 +29,5 @@ web/dist/**/*
 **/*.njsproj
 **/*.sln
 **/*.sw? 
+# vendored packages must not be caught by the log ignore rules
+!vendor/**/logs

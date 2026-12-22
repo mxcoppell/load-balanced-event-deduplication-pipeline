@@ -147,7 +147,7 @@ Flow:
 - **Platform**: MacOS
 - **Tools**:
   - Docker Desktop for local Kubernetes cluster
-  - Go 1.21 for backend services
+  - Go 1.26 for backend services
   - Node.js for WebUI development
 - **Languages and Frameworks**:
   - Backend: Go

@@ -24,7 +24,7 @@ This project implements a distributed system to test and analyze key expiration 
 
 - Docker Desktop with Kubernetes enabled
 - kubectl
-- Go 1.21+ (optional, only needed for local development)
+- Go 1.26+ (optional, only needed for local development)
 - Node.js 20+ (optional, only needed for local UI development)
 
 ## Setup
